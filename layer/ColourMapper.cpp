@@ -190,7 +190,7 @@ ColourMapper::~ColourMapper()
 int
 ColourMapper::getColourMapCount()
 {
-    return 15;
+    return 16;
 }
 
 QString
